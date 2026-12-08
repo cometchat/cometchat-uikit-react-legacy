@@ -1,8 +1,13 @@
+> [!CAUTION]
+> **This is the legacy CometChat React UI Kit (v4, last release 4.3.38). It is no longer maintained.**
+>
+> Try our new React UI Kit: **[cometchat/cometchat-uikit-react](https://github.com/cometchat/cometchat-uikit-react)** · [Documentation](https://www.cometchat.com/docs/ui-kit/react/overview) · [Upgrade guide](https://www.cometchat.com/docs/ui-kit/react/v4/upgrade-to-v5)
+
 <p align="center">
   <img alt="CometChat" src="https://assets.cometchat.io/website/images/logos/banner.png">
 </p>
 
-# CometChat UI Kit for React
+# CometChat UI Kit for React (Legacy)
 
 The CometChat React UI Kit provides a pre-built user interface kit that developers can use to quickly integrate a reliable & fully-featured chat experience into an existing or a new app.
 
